@@ -15,7 +15,7 @@ jobs:
       - uses: actions/checkout@v4
       - name: Scarica e decomprimi EPG Italia
         run: |
-          curl -fL -A "Mozilla/5.0" "https://epgshare01.online" -o epg.xml.gz
+          curl -fL "https://open-epg.com" -o epg.xml.gz
           gunzip -f epg.xml.gz
       - name: Salva su GitHub
         run: |
